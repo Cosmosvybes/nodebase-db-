@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Etherbill",
+    "collections": [
+      { "name": "users", "docs": [] },
+      {
+        "name": "pool",
+        "docs": [
+          {
+            "collection": "books",
+            "record": [
+              { "user": "Ayomide" },
+              { "user": "Ghri" },
+              { "user": "Aghrava" }
+            ]
+          },
+          {
+            "collection": "users",
+            "record": [
+              { "user": "Ayomide" },
+              { "user": "Ghri" },
+              { "user": "Aghrava" }
+            ]
+          }
+        ]
+      }
+    ],
+    "uid": "638ab5fdb3339b0296db1bf5e32a3df5c8dd27478bdb2afb946eeb7745cf0fc3"
+  },
+  {
+    "name": "Shareshed",
+    "collections": [
+      { "name": "pool", "docs": [{ "user": "Ayomide" }, { "user": "Ghri" }] }
+    ],
+    "uid": "a391f7a3e1a68ea0185f57ccfd9a2caab937a824ef170633ec9f8afd8789d7dc"
+  }
+]
